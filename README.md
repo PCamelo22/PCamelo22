@@ -69,7 +69,7 @@ Minha atuação vai desde a criação de **macros VBA** para consolidação de d
 - 🖥️ Interface com 3 modos: Painel gerencial, TV (display) e Inserção de dados
 - 🔄 Tela de cadastro de novos contratos integrada
 
-### 💰 ElaConta — Plataforma de Contabilidade
+### 💰 Nexus Contabilidade
 > **Sistema full-stack de contabilidade para escritório contábil**
 - 🔧 **Stack:** FastAPI · SQLAlchemy · PostgreSQL · Jinja2/HTML · Recharts
 - 🔐 Autenticação JWT com áreas separadas (cliente e contador)
