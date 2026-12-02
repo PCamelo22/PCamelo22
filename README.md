@@ -78,13 +78,13 @@ Minha atuação vai da criação de **macros VBA** e **automações com n8n** at
 
 ## 🚀 Projetos em Destaque
 
-<!-- 🖼️ IMAGENS: troque cada link placehold.co pelo print do projeto (ex.: assets/myfin.png). Use dados fictícios nos prints. -->
+<!-- 🖼️ IMAGENS: as que ainda usam placehold.co aguardam print do projeto (salvar em assets/). Use sempre dados fictícios. -->
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://placehold.co/800x450/0d1117/3FCF8E.png?text=MyFin" alt="MyFin" width="100%">
+<img src="assets/myfin.png" alt="MyFin" width="100%">
 
 <h3>💸 MyFin</h3>
 <p><b>PWA de gestão financeira de uso pessoal, instalável no iPhone</b></p>
@@ -139,7 +139,7 @@ Minha atuação vai da criação de **macros VBA** e **automações com n8n** at
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://placehold.co/800x450/0d1117/FF4B4B.png?text=Acompanhamento+de+Contratos" alt="Acompanhamento de Contratos" width="100%">
+<img src="assets/acompanhamento-contratos.png" alt="Acompanhamento de Contratos" width="100%">
 
 <h3>📋 Acompanhamento de Contratos</h3>
 <p><b>Dashboard interativo para gestão de contratos em tempo real</b></p>
@@ -163,7 +163,7 @@ Minha atuação vai da criação de **macros VBA** e **automações com n8n** at
 </td>
 <td width="50%" valign="top">
 
-<img src="https://placehold.co/800x450/0d1117/009688.png?text=Nexus+Contabilidade" alt="Nexus Contabilidade" width="100%">
+<img src="assets/nexus.png" alt="Nexus Contabilidade" width="100%">
 
 <h3>💰 Nexus Contabilidade</h3>
 <p><b>Sistema full-stack de contabilidade para escritório contábil</b></p>
@@ -171,16 +171,18 @@ Minha atuação vai da criação de **macros VBA** e **automações com n8n** at
 <img src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
 <img src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
 <img src="https://img.shields.io/badge/-Jinja2-B41717?style=flat-square&logo=jinja&logoColor=white">
+<img src="https://img.shields.io/badge/-Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white">
+<img src="https://img.shields.io/badge/-Render-46E3B7?style=flat-square&logo=render&logoColor=black">
 </p>
 <a href="https://github.com/PCamelo22/NexusContabilidade-">📂 Ver código</a>
 
 <details>
 <summary><b>Ver detalhes</b></summary>
 <ul>
-<li>🔧 <b>Stack:</b> FastAPI · SQLAlchemy · PostgreSQL · Jinja2/HTML · Recharts</li>
+<li>🔧 <b>Stack:</b> FastAPI · SQLAlchemy · PostgreSQL · Jinja2/HTML · Plotly · JWT + CSP · Deploy no Render</li>
 <li>🔐 Autenticação JWT com áreas separadas (cliente e contador)</li>
 <li>📄 Upload de Excel/PDF, consulta de CNPJ via BrasilAPI</li>
-<li>📊 Dashboards financeiros, DRE e fluxo de cadastro multi-etapas</li>
+<li>📊 Dashboards financeiros interativos (Plotly), DRE e fluxo de cadastro multi-etapas</li>
 <li>📱 Integração com WhatsApp para comunicação com clientes</li>
 <li>🎯 MVP em andamento com plano de expansão SaaS</li>
 </ul>
