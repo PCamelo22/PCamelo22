@@ -80,7 +80,7 @@ Minha atuação vai da criação de **macros VBA** e **automações com n8n** at
 
 > 🔒 Os repositórios destes projetos são privados. Clique em **Ver detalhes** para conhecer cada um — demonstração ou acesso ao código disponíveis mediante solicitação.
 
-<!-- 🖼️ IMAGENS: as que ainda usam placehold.co aguardam print do projeto (salvar em assets/). Use sempre dados fictícios. -->
+<!-- 🖼️ IMAGENS em assets/ — sempre com dados fictícios. -->
 
 <table>
 <tr>
@@ -113,7 +113,7 @@ Minha atuação vai da criação de **macros VBA** e **automações com n8n** at
 </td>
 <td width="50%" valign="top">
 
-<img src="https://placehold.co/800x450/0d1117/EA4B71.png?text=Automacao+de+OS+com+n8n" alt="Automação de OS com n8n" width="100%">
+<img src="assets/automacao-n8n.png" alt="Automação de OS com n8n" width="100%">
 
 <h3>⚙️ Automação de Ordens de Serviço</h3>
 <p><b>Workflow n8n que transformou a triagem manual de e-mails em relatório diário</b></p>
@@ -220,7 +220,7 @@ Minha atuação vai da criação de **macros VBA** e **automações com n8n** at
 </td>
 <td width="50%" valign="top">
 
-<img src="https://placehold.co/800x450/0d1117/217346.png?text=Macros+VBA+Arquivistica" alt="Macros VBA para Arquivística" width="100%">
+<img src="assets/macros-vba.png" alt="Macros VBA para Arquivística" width="100%">
 
 <h3>📂 Macros VBA para Arquivística</h3>
 <p><b>Automação em Excel para tratamento de acervos documentais</b></p>
@@ -243,7 +243,7 @@ Minha atuação vai da criação de **macros VBA** e **automações com n8n** at
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://placehold.co/800x450/0d1117/F7DF1E.png?text=Levantamento+de+Processos" alt="Dashboard de Levantamento de Processos" width="100%">
+<img src="assets/levantamento-processos.png" alt="Dashboard de Levantamento de Processos" width="100%">
 
 <h3>📊 Levantamento de Processos</h3>
 <p><b>Painel web para métricas de produção em inventário arquivístico</b></p>
