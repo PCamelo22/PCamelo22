@@ -313,7 +313,24 @@ Minha atuação vai da criação de **macros VBA** e **automações com n8n** at
 </td>
 <td width="50%" valign="top">
 
-<!-- Espaço reservado: Dashboard de Vendas em Excel (aguardando imagem) -->
+<img src="assets/dashboard-vendas-excel.jpg" alt="Dashboard de Vendas em Excel" width="100%">
+
+<h3>📊 Dashboard de Vendas (Excel)</h3>
+<p><b>Projeto de estudo: acompanhamento de metas e receita por vendedor e produto</b></p>
+<p>
+<img src="https://img.shields.io/badge/-Excel%20Avançado-217346?style=flat-square&logo=microsoftexcel&logoColor=white">
+</p>
+
+<details>
+<summary><b>Ver detalhes</b></summary>
+<ul>
+<li>👤 Receita por vendedor com minigráficos de tendência</li>
+<li>🎯 Meta x receita mês a mês, com filtro por ano (2019–2021)</li>
+<li>📈 Evolução da receita por produto</li>
+<li>🧮 Matriz vendedor x produto com os valores vendidos</li>
+<li>🎨 Layout de dashboard construído inteiramente no Excel</li>
+</ul>
+</details>
 
 </td>
 </tr>
