@@ -264,14 +264,56 @@ Minha atuação vai da criação de **macros VBA** e **automações com n8n** at
 </td>
 <td width="50%" valign="top">
 
-<img src="https://placehold.co/800x450/0d1117/58A6FF.png?text=Sistema+de+Varredura" alt="Sistema de Varredura" width="100%">
+<img src="assets/sistema-varredura.png" alt="Sistema de Varredura" width="100%">
 
 <h3>🔍 Sistema de Varredura</h3>
-<p><b>Sistema de varredura em duas versões: web e Python</b></p>
+<p><b>Pesquisa de palavras-chave em lotes de planilhas Excel</b></p>
 <p>
-<img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
 <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/-Tkinter-3776AB?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/-Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white">
 </p>
+
+<details>
+<summary><b>Ver detalhes</b></summary>
+<ul>
+<li>📁 Varre todas as planilhas de uma pasta em busca de uma ou várias palavras-chave</li>
+<li>📍 Indica o arquivo e a aba de cada ocorrência encontrada</li>
+<li>📄 Opção de pesquisar em um arquivo único</li>
+<li>📤 Exporta os arquivos encontrados para uma pasta separada</li>
+<li>🌐 Desenvolvido em duas versões: desktop (Python/Tkinter) e web</li>
+</ul>
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="assets/dashboard-vendas-powerbi.jpg" alt="Dashboard de Vendas em Power BI" width="100%">
+
+<h3>📈 Dashboard de Vendas (Power BI)</h3>
+<p><b>Projeto de estudo: análise de faturamento e vendas de uma rede varejista</b></p>
+<p>
+<img src="https://img.shields.io/badge/-Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black">
+<img src="https://img.shields.io/badge/-DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black">
+</p>
+
+<details>
+<summary><b>Ver detalhes</b></summary>
+<ul>
+<li>💵 Indicadores de faturamento total e produto mais vendido</li>
+<li>📅 Evolução mensal de faturamento x quantidade vendida (2017–2019)</li>
+<li>🏷️ Ranking de vendas por marca</li>
+<li>🌎 Distribuição do faturamento por continente</li>
+<li>🎓 Desenvolvido com a base de estudo Contoso</li>
+</ul>
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+<!-- Espaço reservado: Dashboard de Vendas em Excel (aguardando imagem) -->
 
 </td>
 </tr>
