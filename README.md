@@ -55,6 +55,8 @@ Minha atuação vai da criação de **macros VBA** e **automações com n8n** at
 | Tecnologia | Uso |
 |:---:|---|
 | ![n8n](https://img.shields.io/badge/-n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) | Orquestração de automações e integrações (e-mail, Google Drive, webhooks, APIs) |
+| ![Claude](https://img.shields.io/badge/-Claude-D97757?style=flat-square&logo=claude&logoColor=white) | Agentes de IA com tarefas agendadas e automação de navegador |
+| ![Obsidian](https://img.shields.io/badge/-Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white) | Base de conhecimento pessoal (segundo cérebro) |
 | ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) | APIs REST de alta performance com documentação automática |
 | ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) | Dashboards e apps de dados interativos |
 | ![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) | Relatórios e visualizações para tomada de decisão |
@@ -131,6 +133,55 @@ Minha atuação vai da criação de **macros VBA** e **automações com n8n** at
 <li>🚦 Planilha organizada por tipo de ocorrência: emergencial, rotina, dúvida ou reincidência</li>
 <li>🔎 Registro de assunto, causa principal e equipamento — e, nos sistemas, o ponto da falha (upload, banco de dados etc.)</li>
 <li>🏢 Usado em produção na gestão de OS dos sistemas de infraestrutura e de acompanhamento da MF Inclusão</li>
+</ul>
+</details>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="assets/agente-controle-ponto.png" alt="Agente de Controle de Ponto" width="100%">
+
+<h3>🤖 Agente de Controle de Ponto</h3>
+<p><b>Agente de IA que gera todo dia o quadro de jornada da equipe</b></p>
+<p>
+<img src="https://img.shields.io/badge/-Claude-D97757?style=flat-square&logo=claude&logoColor=white">
+<img src="https://img.shields.io/badge/-Automação%20de%20navegador-4285F4?style=flat-square&logo=googlechrome&logoColor=white">
+</p>
+
+<details>
+<summary><b>Ver detalhes</b></summary>
+<ul>
+<li>⏰ Executado diariamente, antes do início do expediente</li>
+<li>🔎 Consulta o sistema de ponto (Flash HROS) e lê o espelho do dia anterior</li>
+<li>📋 Monta um quadro com atrasos, faltas, atestados e quem ainda não registrou o ponto</li>
+<li>⏱️ Aplica automaticamente a regra de tolerância de atraso</li>
+<li>🔐 Dados sensíveis de colaboradores tratados conforme a LGPD</li>
+<li>🧠 Eu desenhei o fluxo, as regras e o formato do relatório; o modelo de IA executa</li>
+</ul>
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/segundo-cerebro.png" alt="Segundo Cérebro com Obsidian e IA" width="100%">
+
+<h3>🧠 Segundo Cérebro (Obsidian + IA)</h3>
+<p><b>Base de conhecimento pessoal atualizada por IA toda semana</b></p>
+<p>
+<img src="https://img.shields.io/badge/-Claude-D97757?style=flat-square&logo=claude&logoColor=white">
+<img src="https://img.shields.io/badge/-Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white">
+<img src="https://img.shields.io/badge/-Markdown-000000?style=flat-square&logo=markdown&logoColor=white">
+</p>
+
+<details>
+<summary><b>Ver detalhes</b></summary>
+<ul>
+<li>🗓️ Todo domingo, um agente de IA consolida no vault o que aconteceu na semana</li>
+<li>🔗 Tarefas, projetos e estudos em notas interligadas</li>
+<li>🕸️ Visão em grafo do que já está unificado e do que ainda está solto</li>
+<li>📝 Notas em Markdown, guardadas localmente</li>
 </ul>
 </details>
 
