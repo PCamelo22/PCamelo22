@@ -27,7 +27,6 @@ Minha atuação vai da criação de **macros VBA** e **automações com n8n** at
 | Período | Cargo | Organização | Destaques |
 |---|---|---|---|
 | 07/2025 – 10/2026 | **Analista de Dados** | MF Inclusão | Gestão de contratos e das ordens de serviço de 24 projetos pelo Brasil; automação da triagem de OS com n8n; dashboards de acompanhamento |
-| 03/2025 – 06/2025 | **Gerente de Projetos** | CETEFE | Gestão dos contratos de tratamento arquivístico e digitalização (STF, GEAP, DNIT) |
 | 04/2025 – 06/2025 | **Estagiário – Análise de Dados** | INSS | Apoio em análise de dados |
 | 03/2020 – 02/2025 | **Assistente Financeiro / Administrativo** | Exército Brasileiro – QG Comando Logístico | Execução e controle de recursos e orçamento |
 
