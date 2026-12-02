@@ -193,26 +193,27 @@ Minha atuação vai da criação de **macros VBA** e **automações com n8n** at
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://placehold.co/800x450/0d1117/3776AB.png?text=Registro+de+Viagem" alt="Registro de Viagem" width="100%">
+<img src="assets/registro-viagem.png" alt="Registro de Viagem" width="100%">
 
 <h3>✈️ Registro de Viagem</h3>
-<p><b>Aplicação desktop para controle de despesas de viagem corporativa</b></p>
+<p><b>Aplicação web para registro e controle de despesas de viagem corporativa</b></p>
 <p>
 <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/-Tkinter-3776AB?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
+<img src="https://img.shields.io/badge/-Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white">
 <img src="https://img.shields.io/badge/-Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white">
 </p>
 
 <details>
 <summary><b>Ver detalhes</b></summary>
 <ul>
-<li>🔧 <b>Stack:</b> Python · Tkinter · SMTP · Excel</li>
-<li>🏨 Comparação de hotéis e geração automática de bilhetes ida/volta</li>
-<li>📧 Envio de e-mail via Google Workspace com App Passwords</li>
-<li>🔒 Configurações protegidas com SHA-256</li>
-<li>📊 Exportação Excel com 4 abas organizadas</li>
-<li>💳 Detecção de PIX e gestão de itinerários</li>
-<li>🔄 5 versões evolutivas até feature-complete</li>
+<li>🔧 <b>Stack:</b> Python · Streamlit · Plotly · Excel (evoluiu de uma versão desktop em Tkinter)</li>
+<li>📝 Registro completo: diárias, hospedagem (até 3 opções), passagens ida/volta, transporte local e materiais</li>
+<li>💰 Resumo de custos calculado automaticamente por categoria, com chave PIX para reembolso</li>
+<li>📜 Histórico com busca por viajante, destino e ano, edição e exclusão</li>
+<li>📊 Painel de gastos com indicadores, gráficos por categoria e total por viagem</li>
+<li>📤 Exportação para Excel e envio por e-mail</li>
+<li>🌗 Modo claro e escuro</li>
 </ul>
 </details>
 
