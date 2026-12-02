@@ -78,6 +78,8 @@ Minha atuação vai da criação de **macros VBA** e **automações com n8n** at
 
 ## 🚀 Projetos em Destaque
 
+> 🔒 Os repositórios destes projetos são privados. Clique em **Ver detalhes** para conhecer cada um — demonstração ou acesso ao código disponíveis mediante solicitação.
+
 <!-- 🖼️ IMAGENS: as que ainda usam placehold.co aguardam print do projeto (salvar em assets/). Use sempre dados fictícios. -->
 
 <table>
@@ -95,7 +97,6 @@ Minha atuação vai da criação de **macros VBA** e **automações com n8n** at
 <img src="https://img.shields.io/badge/-Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white">
 <img src="https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white">
 </p>
-<a href="https://github.com/PCamelo22/Meu-controle">📂 Ver código</a>
 
 <details>
 <summary><b>Ver detalhes</b></summary>
@@ -174,7 +175,6 @@ Minha atuação vai da criação de **macros VBA** e **automações com n8n** at
 <img src="https://img.shields.io/badge/-Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white">
 <img src="https://img.shields.io/badge/-Render-46E3B7?style=flat-square&logo=render&logoColor=black">
 </p>
-<a href="https://github.com/PCamelo22/NexusContabilidade-">📂 Ver código</a>
 
 <details>
 <summary><b>Ver detalhes</b></summary>
@@ -271,7 +271,6 @@ Minha atuação vai da criação de **macros VBA** e **automações com n8n** at
 <img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
 <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white">
 </p>
-<a href="https://github.com/PCamelo22/sistema-de-varredura-">🌐 Versão web</a> · <a href="https://github.com/PCamelo22/sistema-de-varredura-em-python">🐍 Versão Python</a>
 
 </td>
 </tr>
